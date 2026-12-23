@@ -1,0 +1,302 @@
+[
+    {
+        "id": "F01",
+        "text": "numpy.reshape\nReturns a reshaped ndarray without changing data.\n\nThe new shape should be compatible with the original shape.",
+        "source": "NumPy Manual — numpy.reshape | https://numpy.org/doc/stable/reference/generated/numpy.reshape.html#numpy.reshape"
+    },
+    {
+        "id": "F02",
+        "text": "numpy.resize\nIf the new array is larger than the original array, then the new array is filled with repeated copies of a.",
+        "source": "NumPy Manual — numpy.resize | https://numpy.org/doc/stable/reference/generated/numpy.resize.html#numpy.resize"
+    },
+    {
+        "id": "F03",
+        "text": "numpy.mean\nCompute the arithmetic mean along the specified axis.\n\nThe default is to compute the mean of the flattened array.",
+        "source": "NumPy Manual — numpy.mean | https://numpy.org/doc/stable/reference/generated/numpy.mean.html#numpy.mean"
+    },
+    {
+        "id": "F04",
+        "text": "numpy.sum\nSum of array elements over a given axis.\n\nThe default, axis=None, will sum all of the elements of the input array.",
+        "source": "NumPy Manual — numpy.sum | https://numpy.org/doc/stable/reference/generated/numpy.sum.html#numpy.sum"
+    },
+    {
+        "id": "F05",
+        "text": "numpy.concatenate\nJoin a sequence of arrays along an existing axis.\n\nIf axis is None, arrays are flattened before use.",
+        "source": "NumPy Manual — numpy.concatenate | https://numpy.org/doc/stable/reference/generated/numpy.concatenate.html#numpy.concatenate"
+    },
+    {
+        "id": "F06",
+        "text": "numpy.stack\nJoin a sequence of arrays along a new axis.\n\nEach array must have the same shape.",
+        "source": "NumPy Manual — numpy.stack | https://numpy.org/doc/stable/reference/generated/numpy.stack.html#numpy.stack"
+    },
+    {
+        "id": "F07",
+        "text": "numpy.zeros\nReturn a new array of given shape and type, filled with zeros.\n\n>>> np.zeros(5)",
+        "source": "NumPy Manual — numpy.zeros | https://numpy.org/doc/stable/reference/generated/numpy.zeros.html#numpy.zeros"
+    },
+    {
+        "id": "F08",
+        "text": "numpy.ones\nReturn a new array of given shape and type, filled with ones.\n\n>>> np.ones(5)",
+        "source": "NumPy Manual — numpy.ones | https://numpy.org/doc/stable/reference/generated/numpy.ones.html#numpy.ones"
+    },
+    {
+        "id": "F09",
+        "text": "numpy.empty\nReturn a new array of given shape and type, without initializing entries.\n\n>>> np.empty([2, 2])",
+        "source": "NumPy Manual — numpy.empty | https://numpy.org/doc/stable/reference/generated/numpy.empty.html#numpy.empty"
+    },
+    {
+        "id": "F10",
+        "text": "numpy.full\nReturn a new array of given shape and type, filled with fill_value.\n\n>>> np.full((2, 2), np.inf)",
+        "source": "NumPy Manual — numpy.full | https://numpy.org/doc/stable/reference/generated/numpy.full.html#numpy.full"
+    },
+    {
+        "id": "F11",
+        "text": "numpy.arange\nReturn evenly spaced values within a given interval.\n\n`arange(start, stop)`: Values are generated within the half-open interval `[start, stop)`.",
+        "source": "NumPy Manual — numpy.arange | https://numpy.org/doc/stable/reference/generated/numpy.arange.html#numpy.arange"
+    },
+    {
+        "id": "F12",
+        "text": "numpy.linspace\nReturn evenly spaced numbers over a specified interval. Returns num evenly spaced samples, calculated over the interval [start, stop].",
+        "source": "NumPy Manual — numpy.linspace | https://numpy.org/doc/stable/reference/generated/numpy.linspace.html#numpy.linspace"
+    },
+    {
+        "id": "F13",
+        "text": "numpy.logspace\nReturn numbers spaced evenly on a log scale.\n\n>>> np.logspace(2.0, 3.0, num=4)",
+        "source": "NumPy Manual — numpy.logspace | https://numpy.org/doc/stable/reference/generated/numpy.logspace.html#numpy.logspace"
+    },
+    {
+        "id": "F14",
+        "text": "numpy.eye\nReturn a 2-D array with ones on the diagonal and zeros elsewhere.\n\n>>> np.eye(2, dtype=np.int_)",
+        "source": "NumPy Manual — numpy.eye | https://numpy.org/doc/stable/reference/generated/numpy.eye.html#numpy.eye"
+    },
+    {
+        "id": "F15",
+        "text": "numpy.identity\nReturn the identity array. The identity array is a square array with ones on the main diagonal.\n\n>>> np.identity(3)",
+        "source": "NumPy Manual — numpy.identity | https://numpy.org/doc/stable/reference/generated/numpy.identity.html#numpy.identity"
+    },
+    {
+        "id": "F16",
+        "text": "numpy.fromiter\nCreate a new 1-dimensional array from an iterable object.",
+        "source": "NumPy Manual — numpy.fromiter | https://numpy.org/doc/stable/reference/generated/numpy.fromiter.html#numpy.fromiter"
+    },
+    {
+        "id": "F17",
+        "text": "numpy.ravel\nReturn a contiguous flattened array. A 1-D array, containing the elements of the input, is returned. A copy is made only if needed.",
+        "source": "NumPy Manual — numpy.ravel | https://numpy.org/doc/stable/reference/generated/numpy.ravel.html#numpy.ravel"
+    },
+    {
+        "id": "F18",
+        "text": "numpy.squeeze\nRemove axes of length one from a.",
+        "source": "NumPy Manual — numpy.squeeze | https://numpy.org/doc/stable/reference/generated/numpy.squeeze.html#numpy.squeeze"
+    },
+    {
+        "id": "F19",
+        "text": "numpy.expand_dims\nExpand the shape of an array. Insert a new axis that will appear at the axis position in the expanded array shape.",
+        "source": "NumPy Manual — numpy.expand_dims | https://numpy.org/doc/stable/reference/generated/numpy.expand_dims.html#numpy.expand_dims"
+    },
+    {
+        "id": "F20",
+        "text": "numpy.transpose\nReturns an array with axes transposed.",
+        "source": "NumPy Manual — numpy.transpose | https://numpy.org/doc/stable/reference/generated/numpy.transpose.html#numpy.transpose"
+    },
+    {
+        "id": "F21",
+        "text": "numpy.swapaxes\nInterchange two axes of an array.",
+        "source": "NumPy Manual — numpy.swapaxes | https://numpy.org/doc/stable/reference/generated/numpy.swapaxes.html#numpy.swapaxes"
+    },
+    {
+        "id": "F22",
+        "text": "numpy.moveaxis\nMove axes of an array to new positions. Other axes remain in their original order.",
+        "source": "NumPy Manual — numpy.moveaxis | https://numpy.org/doc/stable/reference/generated/numpy.moveaxis.html#numpy.moveaxis"
+    },
+    {
+        "id": "F23",
+        "text": "numpy.flip\nReverse the order of elements in an array along the given axis.",
+        "source": "NumPy Manual — numpy.flip | https://numpy.org/doc/stable/reference/generated/numpy.flip.html#numpy.flip"
+    },
+    {
+        "id": "F24",
+        "text": "numpy.roll\nRoll array elements along a given axis. Elements that roll beyond the last position are re-introduced at the first.",
+        "source": "NumPy Manual — numpy.roll | https://numpy.org/doc/stable/reference/generated/numpy.roll.html#numpy.roll"
+    },
+    {
+        "id": "F25",
+        "text": "numpy.take\nTake elements from an array along an axis.",
+        "source": "NumPy Manual — numpy.take | https://numpy.org/doc/stable/reference/generated/numpy.take.html#numpy.take"
+    },
+    {
+        "id": "F26",
+        "text": "numpy.where\nReturn elements chosen from x or y depending on condition.",
+        "source": "NumPy Manual — numpy.where | https://numpy.org/doc/stable/reference/generated/numpy.where.html#numpy.where"
+    },
+    {
+        "id": "F27",
+        "text": "numpy.nonzero\nReturn the indices of the elements that are non-zero.",
+        "source": "NumPy Manual — numpy.nonzero | https://numpy.org/doc/stable/reference/generated/numpy.nonzero.html#numpy.nonzero"
+    },
+    {
+        "id": "F28",
+        "text": "numpy.argwhere\nFind the indices of array elements that are non-zero, grouped by element.",
+        "source": "NumPy Manual — numpy.argwhere | https://numpy.org/doc/stable/reference/generated/numpy.argwhere.html#numpy.argwhere"
+    },
+    {
+        "id": "F29",
+        "text": "numpy.flatnonzero\nReturn indices that are non-zero in the flattened version of a. This is equivalent to `np.nonzero(np.ravel(a))[0]`.",
+        "source": "NumPy Manual — numpy.flatnonzero | https://numpy.org/doc/stable/reference/generated/numpy.flatnonzero.html#numpy.flatnonzero"
+    },
+    {
+        "id": "F30",
+        "text": "numpy.compress\nReturn selected slices of an array along given axis.",
+        "source": "NumPy Manual — numpy.compress | https://numpy.org/doc/stable/reference/generated/numpy.compress.html#numpy.compress"
+    },
+    {
+        "id": "F31",
+        "text": "numpy.extract\nReturn the elements of an array that satisfy some condition.",
+        "source": "NumPy Manual — numpy.extract | https://numpy.org/doc/stable/reference/generated/numpy.extract.html#numpy.extract"
+    },
+    {
+        "id": "F32",
+        "text": "numpy.select\nReturn an array drawn from elements in choicelist, depending on conditions.",
+        "source": "NumPy Manual — numpy.select | https://numpy.org/doc/stable/reference/generated/numpy.select.html#numpy.select"
+    },
+    {
+        "id": "F33",
+        "text": "numpy.choose\nConstruct an array from an index array and a list of arrays to choose from.",
+        "source": "NumPy Manual — numpy.choose | https://numpy.org/doc/stable/reference/generated/numpy.choose.html#numpy.choose"
+    },
+    {
+        "id": "F34",
+        "text": "numpy.take_along_axis\nTake values from the input array by matching 1d index and data slices.",
+        "source": "NumPy Manual — numpy.take_along_axis | https://numpy.org/doc/stable/reference/generated/numpy.take_along_axis.html#numpy.take_along_axis"
+    },
+    {
+        "id": "F35",
+        "text": "numpy.add\nAdd arguments element-wise.\n\n>>> np.add(1.0, 4.0)",
+        "source": "NumPy Manual — numpy.add | https://numpy.org/doc/stable/reference/generated/numpy.add.html#numpy.add"
+    },
+    {
+        "id": "F36",
+        "text": "numpy.subtract\nSubtract arguments, element-wise.\n\n>>> np.subtract(1.0, 4.0)",
+        "source": "NumPy Manual — numpy.subtract | https://numpy.org/doc/stable/reference/generated/numpy.subtract.html#numpy.subtract"
+    },
+    {
+        "id": "F37",
+        "text": "numpy.multiply\nMultiply arguments element-wise.\n\n>>> np.multiply(2.0, 4.0)",
+        "source": "NumPy Manual — numpy.multiply | https://numpy.org/doc/stable/reference/generated/numpy.multiply.html#numpy.multiply"
+    },
+    {
+        "id": "F38",
+        "text": "numpy.divide\nDivide arguments element-wise.\n\n>>> np.divide(2.0, 4.0)",
+        "source": "NumPy Manual — numpy.divide | https://numpy.org/doc/stable/reference/generated/numpy.divide.html#numpy.divide"
+    },
+    {
+        "id": "F39",
+        "text": "numpy.power\nFirst array elements raised to powers from second array, element-wise. Raise each base in x1 to the positionally-corresponding power in x2.",
+        "source": "NumPy Manual — numpy.power | https://numpy.org/doc/stable/reference/generated/numpy.power.html#numpy.power"
+    },
+    {
+        "id": "F40",
+        "text": "numpy.sqrt\nReturn the non-negative square-root of an array, element-wise.\n\n>>> np.sqrt([1,4,9])",
+        "source": "NumPy Manual — numpy.sqrt | https://numpy.org/doc/stable/reference/generated/numpy.sqrt.html#numpy.sqrt"
+    },
+    {
+        "id": "F41",
+        "text": "numpy.absolute\nCalculate the absolute value element-wise. `np.abs` is a shorthand for this function.",
+        "source": "NumPy Manual — numpy.absolute | https://numpy.org/doc/stable/reference/generated/numpy.absolute.html#numpy.absolute"
+    },
+    {
+        "id": "F42",
+        "text": "numpy.round\nEvenly round to the given number of decimals.\n\n>>> np.round([0.37, 1.64])",
+        "source": "NumPy Manual — numpy.round | https://numpy.org/doc/stable/reference/generated/numpy.round.html#numpy.round"
+    },
+    {
+        "id": "F43",
+        "text": "numpy.prod\nReturn the product of array elements over a given axis.\n\n>>> np.prod([1.,2.])",
+        "source": "NumPy Manual — numpy.prod | https://numpy.org/doc/stable/reference/generated/numpy.prod.html#numpy.prod"
+    },
+    {
+        "id": "F44",
+        "text": "numpy.median\nCompute the median along the specified axis.",
+        "source": "NumPy Manual — numpy.median | https://numpy.org/doc/stable/reference/generated/numpy.median.html#numpy.median"
+    },
+    {
+        "id": "F45",
+        "text": "numpy.std\nCompute the standard deviation along the specified axis.",
+        "source": "NumPy Manual — numpy.std | https://numpy.org/doc/stable/reference/generated/numpy.std.html#numpy.std"
+    },
+    {
+        "id": "F46",
+        "text": "numpy.var\nCompute the variance along the specified axis.",
+        "source": "NumPy Manual — numpy.var | https://numpy.org/doc/stable/reference/generated/numpy.var.html#numpy.var"
+    },
+    {
+        "id": "F47",
+        "text": "numpy.min\nReturn the minimum of an array or minimum along an axis.",
+        "source": "NumPy Manual — numpy.min | https://numpy.org/doc/stable/reference/generated/numpy.min.html#numpy.min"
+    },
+    {
+        "id": "F48",
+        "text": "numpy.max\nReturn the maximum of an array or maximum along an axis.",
+        "source": "NumPy Manual — numpy.max | https://numpy.org/doc/stable/reference/generated/numpy.max.html#numpy.max"
+    },
+    {
+        "id": "F49",
+        "text": "numpy.percentile\nCompute the q-th percentile of the data along the specified axis.",
+        "source": "NumPy Manual — numpy.percentile | https://numpy.org/doc/stable/reference/generated/numpy.percentile.html#numpy.percentile"
+    },
+    {
+        "id": "F50",
+        "text": "numpy.quantile\nCompute the q-th quantile of the data along the specified axis.",
+        "source": "NumPy Manual — numpy.quantile | https://numpy.org/doc/stable/reference/generated/numpy.quantile.html#numpy.quantile"
+    },
+    {
+        "id": "F51",
+        "text": "numpy.average\nCompute the weighted average along the specified axis.",
+        "source": "NumPy Manual — numpy.average | https://numpy.org/doc/stable/reference/generated/numpy.average.html#numpy.average"
+    },
+    {
+        "id": "F52",
+        "text": "numpy.ptp\nRange of values (maximum - minimum) along an axis.",
+        "source": "NumPy Manual — numpy.ptp | https://numpy.org/doc/stable/reference/generated/numpy.ptp.html#numpy.ptp"
+    },
+    {
+        "id": "F53",
+        "text": "numpy.vstack\nStack arrays in sequence vertically (row wise).",
+        "source": "NumPy Manual — numpy.vstack | https://numpy.org/doc/stable/reference/generated/numpy.vstack.html#numpy.vstack"
+    },
+    {
+        "id": "F54",
+        "text": "numpy.hstack\nStack arrays in sequence horizontally (column wise).",
+        "source": "NumPy Manual — numpy.hstack | https://numpy.org/doc/stable/reference/generated/numpy.hstack.html#numpy.hstack"
+    },
+    {
+        "id": "F55",
+        "text": "numpy.dstack\nStack arrays in sequence depth wise (along third axis).",
+        "source": "NumPy Manual — numpy.dstack | https://numpy.org/doc/stable/reference/generated/numpy.dstack.html#numpy.dstack"
+    },
+    {
+        "id": "F56",
+        "text": "numpy.column_stack\nStack 1-D arrays as columns into a 2-D array.",
+        "source": "NumPy Manual — numpy.column_stack | https://numpy.org/doc/stable/reference/generated/numpy.column_stack.html#numpy.column_stack"
+    },
+    {
+        "id": "F57",
+        "text": "numpy.split\nIf indices_or_sections is an integer, N, the array will be divided into N equal arrays along axis.",
+        "source": "NumPy Manual — numpy.split | https://numpy.org/doc/stable/reference/generated/numpy.split.html#numpy.split"
+    },
+    {
+        "id": "F58",
+        "text": "numpy.array_split\nSplit an array into multiple sub-arrays.\n\n`array_split` allows indices_or_sections to be an integer that does not equally divide the axis.",
+        "source": "NumPy Manual — numpy.array_split | https://numpy.org/doc/stable/reference/generated/numpy.array_split.html#numpy.array_split"
+    },
+    {
+        "id": "F59",
+        "text": "numpy.hsplit\nSplit an array into multiple sub-arrays horizontally (column-wise).",
+        "source": "NumPy Manual — numpy.hsplit | https://numpy.org/doc/stable/reference/generated/numpy.hsplit.html#numpy.hsplit"
+    },
+    {
+        "id": "F60",
+        "text": "numpy.vsplit\nSplit an array into multiple sub-arrays vertically (row-wise).",
+        "source": "NumPy Manual — numpy.vsplit | https://numpy.org/doc/stable/reference/generated/numpy.vsplit.html#numpy.vsplit"
+    }
+]
